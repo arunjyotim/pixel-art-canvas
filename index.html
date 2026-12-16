@@ -1,55 +1,53 @@
 <!DOCTYPE html>
 <html lang="">
 <head>
-  <meta charset="utf-8">  
+  <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Pixel Art Canvas</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <main class="app">
-    <header class="header">  
+    <header class="header">
       <h1>Pixel Art Canvas</h1>
       <div class="actions">
         <button id="theme-toggle" type="button">Theme</button>
         <button id="clear-btn" type="button">Clear</button>
         <button id="export-btn" type="button">Export PNG</button>
       </div>
-    </header>  
+    </header>
     <div class="workspace">
       <aside class="sidebar">
         <section class="control-group">
           <label for="grid-size">Grid Size</label>
           <select id="grid-size">
             <option value="8">8 x 8</option>
-            <option value="16" selected>16 x 16</option>  
+            <option value="16" selected>16 x 16</option>
             <option value="32">32 x 32</option>
           </select>
         </section>
         <section class="control-group">
           <label for="tool-select">Tool</label>
           <div class="tool-buttons">
-            <button id="tool-pencil" class="tool-btn active" type="button">Pencil</button>  
+            <button id="tool-pencil" class="tool-btn active" type="button">Pencil</button>
             <button id="tool-eraser" class="tool-btn" type="button">Eraser</button>
             <button id="tool-fill" class="tool-btn" type="button">Fill</button>
           </div>
         </section>
         <section class="control-group">
           <label for="color-picker">Color</label>
-          <input id="color-picker" type="color" value="#2f6f55">  
+          <input id="color-picker" type="color" value="#2f6f55">
         </section>
         <section class="control-group">
           <label>Palette</label>
           <div id="palette" class="palette"></div>
         </section>
       </aside>
-      <div class="canvas-container">  
+      <div class="canvas-container">
         <div id="pixel-grid" class="pixel-grid"></div>
       </div>
     </div>
   </main>
   <script src="script.js"></script>
 </body>
-</html>  
-
-
+</html>
